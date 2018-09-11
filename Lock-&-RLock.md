@@ -33,7 +33,11 @@ def func(arg):
 
     v.append(arg)
     time.sleep(0.01)
-func()
+    m = v[-1]
+    print(arg,m)
+
+    lock.release()
+    lock.release()
 
 for i in range(10):
     t =threading.Thread(target=func,args=(i,))
