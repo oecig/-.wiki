@@ -1,5 +1,5 @@
-Lock
-
+### Lock
+```
 import threading
 import time
 
@@ -17,10 +17,10 @@ def func(arg):
 for i in range(10):
     t = threading.Thread(target=func,args=(i,))
     t.start()
+```
 
-
-RLock递归锁
-
+### RLock递归锁
+```
 import threading
 import time
 
@@ -42,3 +42,4 @@ def func(arg):
 for i in range(10):
     t =threading.Thread(target=func,args=(i,))
     t.start()
+```
