@@ -17,6 +17,26 @@ s = time.strftime('%Y-%m-%d %H:%M:%S')
 print(s)
 ```
 
+### 结构化时间
+```
+print(time.localtime())
+
+
+将时间戳结构化再格式化
+```
+t = time.localtime(12345678)  # 结构化时间
+s = time.strftime('%Y-%m-%d %H:%M:%S',t)  #格式化时间
+print(s)
+```
+
+将时间转化成结构时间再转换成时间戳
+```
+s = '2020-10-01 12:18:12'
+t = time.striptime(s,'%Y-%m-%d %H:%M:%S')
+print(time.mktime(t))
+```
+
+
 
 
 
