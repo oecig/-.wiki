@@ -54,4 +54,18 @@ padding: 20px 30px;
 padding: 20px;
 ```
 
+**border**
+* border三要素:粗细，线性样式，颜色
+1. border-width: 3px;
+2. border-style: solid,dotted,double,dashed;
+3. border-color: red,blue,green;
+
+**margin**
+margin-top: 30px;  
+盒子向下移动了30px  
+
+margin-left: 30px;
+盒子向右移动了30px
+
+
 
