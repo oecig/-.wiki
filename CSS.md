@@ -23,3 +23,21 @@
 
 **子代选择器**  
 `div>p{}`
+
+
+### 盒模型
+
+**盒模型的属性**  
+width:内容的宽度  
+height:内容的高度  
+padding:内边距，边框到内容的距离  
+border:边框，指的是盒子的宽度  
+margin:外边距，盒子边框到最近盒子的距离
+
+* padding的设置  
+padding-top: 30px;  
+padding-right: 30px;
+padding-bottom: 30px;
+padding-left: 30px
+
+
