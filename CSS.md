@@ -36,8 +36,22 @@ margin:外边距，盒子边框到最近盒子的距离
 
 * padding的设置  
 padding-top: 30px;  
-padding-right: 30px;
-padding-bottom: 30px;
+padding-right: 30px;  
+padding-bottom: 30px;  
 padding-left: 30px
+
+```
+/*上 右 下 左*/
+padding: 20px 30px 40px 50px;
+
+/*上 左右 下*/
+padding: 20px 30px 40px;
+
+/*上下 左右*/
+padding: 20px 30px;
+
+/*上下左右*/
+padding: 20px;
+```
 
 
