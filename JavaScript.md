@@ -18,6 +18,15 @@
     var a = prompt('今天温度多少');
     console.log(a);
 </script>
+```
+
+**字符串转数字**
+```
+var a = parseInt("5");
+console.log(a)
+```
+
+
 
 
 
