@@ -11,3 +11,18 @@
     console.log(a);
 </script>
 ```
+
+**用户输入**
+```
+<script type="text/javascript">
+    var a = prompt('今天温度多少');
+    console.log(a);
+</script>
+
+
+
+
+
+
+
+
