@@ -26,9 +26,11 @@ var a = parseInt("5");
 console.log(a)
 ```
 
-foreach content  length pop push shift unshift slice splice
+foreach concat  length pop push shift unshift slice splice
 
-concat ideaxof  slice small substr
+concat indexOf  match slice small split substr substring
+
+trim
 
 
 
