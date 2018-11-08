@@ -26,7 +26,7 @@ var a = parseInt("5");
 console.log(a)
 ```
 
-
+foreach content  length pop push shift unshift slice splice
 
 
 
