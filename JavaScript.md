@@ -28,6 +28,8 @@ console.log(a)
 
 foreach content  length pop push shift unshift slice splice
 
+concat ideaxof  slice small substr
+
 
 
 
