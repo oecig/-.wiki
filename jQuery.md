@@ -28,5 +28,7 @@ $(function(){
 })
 ```
 
-
+### jQuery基本选择器
+**id选择器**  
+`$("#demo").css("background","red")`
 
