@@ -29,6 +29,14 @@ $(function(){
 ```
 
 ### jQuery基本选择器
-**id选择器**  
+**id选择器(#)**  
 `$("#demo").css("background","red")`
+
+**类选择器(.)**  
+`$(".liItem").css("background","red")`
+
+**标签选择器(元素名)**  
+`$("div").css("background","red")`
+
+
 
