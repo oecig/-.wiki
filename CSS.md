@@ -12,13 +12,24 @@
 ```
 <link rel="stylesheet" href="./index.css">
 ```
+
+* 标签选择器  
+`span{}`
+
 * id选择器  
 `#box{}`
 
-* 标签选择器  
-`body{}`
+* 类选择器  
+```
+<div>
+    <p class="weather">下雨</p>
+</div>
 
-**后代选择器**  
+/*选择类*/
+.weather{}
+```
+
+* 后代选择器  
 `div p{}`
 
 **子代选择器**  
