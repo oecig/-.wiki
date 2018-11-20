@@ -58,7 +58,27 @@ desc t1;
 **增**  
 ```
 # 插入数据
-insert t1(id,name) values
+insert t1(id,name) values(1,"jack"),(2,"tom"),(3,"bill");
+```
+
+**删**  
+```
+delete from t1;
+delete from t1 where id=1;
+```
+
+**改**  
+```
+update db1.t1 set name='zhangsan';
+update db1.t1 set name='alex' where id=2;
+```
+
+**查**  
+```
+selete id from db1.t1;
+selete id,name from db1.t1;
+selete * from db1.t1;
+```
 
 
 
