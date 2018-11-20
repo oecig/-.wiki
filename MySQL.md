@@ -17,3 +17,50 @@ show create database db1;
 # 查看所有的数据库
 show databases;
 ```
+
+### 操作文件(表)
+```
+# 切换文件夹
+use db1;
+
+# 查看当前所在的文件夹
+select database();
+```
+
+**增**  
+`create table t1(id int,name char);`
+
+**删**  
+`drop table t1;`
+
+**改**  
+```
+# modify修改
+alter table t1 modify name char(6);
+
+# name改成NAME
+alter table t1 change name NAME char(7);
+```
+
+**查**  
+```
+# 查看当前t1表
+show create table t1;
+
+# 查看所有的表
+show tables;
+
+# 查看表的详细信息
+desc t1;
+```
+
+### 操作文件内容(记录)
+**增**  
+```
+# 插入数据
+insert t1(id,name) values
+
+
+
+
+
