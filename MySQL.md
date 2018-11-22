@@ -120,7 +120,8 @@ limit
 ```
 # 分组是发生在where之后的,即分组是基于where之后得到的记录而进行的  
 # 分组指的是将所有记录按照某个相同字段进行归类,
-
+select * from table1 group by post;
+```
 
 
 
