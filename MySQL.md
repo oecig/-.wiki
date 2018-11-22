@@ -28,7 +28,10 @@ select database();
 ```
 
 **增**  
-`create table t1(id int,name char);`
+```
+create table t1(id int,name char);
+# 创建的表里面由两个字段，一个是id，另一个是name
+```
 
 **删**  
 `drop table t1;`
