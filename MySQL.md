@@ -129,7 +129,7 @@ avg() 求平均值
 sum() 求和
 count() 求总个数
 
-* having过滤
+* having过滤  
 HAVING发生在分组group by之后，所以having可以使用分组的字段,无法直接取到其他字段,可以使用聚合函数
 
 * order by 查询排序
