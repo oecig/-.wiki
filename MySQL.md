@@ -82,13 +82,14 @@ selete * from db1.t1;
 
 ## 单表查询
 ### 单表查询语法
+```
 SELECT 字段1,字段2 FROM 表名  
         WHERE 条件  
         GROUP BY field  
         HAVING 筛选  
         ORDER BY field  
         Limit 限制条数  
-
+```
 **关键字的执行优先级**  
 from  
 where  
@@ -114,6 +115,13 @@ limit
 3. in(80,90,100) 值是80或90或100
 4. like 'jack_' _可以是%,%可以是多个字符,_表示一个字符
 5. 逻辑运算符,在多个条件可以直接使用 and or not
+
+* group by 分组查询
+```
+# 分组是发生在where之后的,即分组是基于where之后得到的记录而进行的  
+# 分组指的是将所有记录按照某个相同字段进行归类,
+
+
 
 
 
