@@ -109,7 +109,6 @@ limit
 8. 限制结果的显示条数
 
 * where约束
-```
 1. 比较运算符<,>,!=
 2. between 80 and 100
 3. in(80,90,100) 值是80或90或100
@@ -129,5 +128,31 @@ min() 求最小值
 avg() 求平均值
 sum() 求和
 count() 求总个数
+
+* having过滤
+HAVING发生在分组group by之后，所以having可以使用分组的字段,无法直接取到其他字段,可以使用聚合函数
+
+* order by 查询排序
+```
+**按单列排序**  
+SELECT * FROM table1 ORDER BY age;
+SELECT * FROM table1 ORDER BY age ASC(升序);
+SELECT * FROM table1 ORDER BY age DESC(降序);
+```
+```
+**按多列排序**  
+举例:先按照age升序排序,如果年纪相同,按照id降序
+SELECT * from table1
+    ORDER BY age ASC,
+    id DESC;
+```
+
+* limit 限制查询的记录数
+```
+SELECT * FROM table1 ORDER BY salary DESC LIMIT 3;  #默认的初始位置为0
+
+SELECT * FROM table1 ORDER BY salary DESC LIMIT 0,5;  # 从第0个开始，先查询出第一条，然后包含这一条在内往后查5条
+```
+
 
 
