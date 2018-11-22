@@ -82,12 +82,32 @@ selete * from db1.t1;
 
 ## 单表查询
 ### 单表查询语法
-```
-SELECT 字段1,字段2 FROM 表名
-        WHERE 条件
-        GROUP BY field
-        HAVING 筛选
-        ORDER BY field
-        Limit 限制条数
+SELECT 字段1,字段2 FROM 表名  
+        WHERE 条件  
+        GROUP BY field  
+        HAVING 筛选  
+        ORDER BY field  
+        Limit 限制条数  
+
+**关键字的执行优先级**  
+from  
+where  
+group by  
+having  
+select  
+distinct  
+order by  
+limit  
+1. from找到表
+2. where制定的约束条件去表中取出记录
+3. 将取出的一条条记录进行分组group by
+4. 将分组的结果用having进行过滤
+5. 执行select
+6. 去重
+7. 将结果按条件排序order by
+8. 限制结果的显示条数
+
+
+
 
 
