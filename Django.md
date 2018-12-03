@@ -10,27 +10,32 @@
 `{{ js|safe }}  # 告诉Django前面的内容是安全的，不用转义`
 
 **自定义filter**
-1. 在app文件夹下创建一个名为templatetags的python package
-2. 在包中创建一个py文件名为my_filter
-3. 在my_filter文件中写入代码
 ```
+1. 在app文件夹下创建一个名为templatetags的python package
+
+2. 在包中创建一个py文件名为my_filter
+
+3. 在my_filter文件中写入代码
 from django import template
 register = template.Library()  # register的名字不能改
-```
+
 4. 写函数
-```
 @register.filter
 def add_asd(value,arg):
     return "{}_{}".format(value,arg)
-```
+
 5. 给定义的函数加装饰器
-```
 @register.filter
 def add_asd(value,arg):
 ```
 
+**使用**
+```
+1. 导入定义的文件
+{% load my_filter %}
 
-
+2. 使用过滤器
+{{ name|add_asd:'very_asd' }}
 
 
 ### 母版和继承
