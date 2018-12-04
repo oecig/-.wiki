@@ -47,3 +47,20 @@ def add_asd(value,arg):
 
 **继承**  
 `{% entends 'base.html' %}`
+
+
+### 装饰器
+装饰器：在不改变原函数的调用方式和函数的情况下，额外的增加功能
+
+1. 简单的装饰器
+```
+def timer(func):
+    def inner():
+        print(time.time())
+        func()
+    return inner
+
+@timer  # func1 = timer(func1)
+def func1():
+    print('func1')
+```
