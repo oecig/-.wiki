@@ -29,8 +29,7 @@ def add_asd(value,arg):
 def add_asd(value,arg):
 ```
 
-**使用**
-```
+**使用**  
 1. 导入定义的文件
 {% load my_filter %}
 
@@ -47,7 +46,6 @@ def add_asd(value,arg):
 
 **继承**  
 `{% entends 'base.html' %}`
-
 
 ### 装饰器
 装饰器：在不改变原函数的调用方式和函数的情况下，额外的增加功能
