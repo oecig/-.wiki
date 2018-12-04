@@ -64,3 +64,36 @@ def timer(func):
 def func1():
     print('func1')
 ```
+
+2. 函数带返回值
+```
+def timer(func):
+    def inner():
+        print(time.time())
+        ret = func()
+        return ret
+    return inner
+```
+
+3. 原函数携带参数
+```
+def download(func):
+    def inner(*args, **kwargs):
+        print('下载软件')
+        func(*args, **kwargs)
+    return inner
+```
+
+4. 完整的装饰器写法
+```
+def wrapper(func):
+    def inner(*args, **kwargs):
+        ret = func(*args, **kwargws)
+        return ret
+    return inner
+```
+
+
+
+
+
