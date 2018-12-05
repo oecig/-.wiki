@@ -108,6 +108,7 @@ def outer(flag):
 @outer(True)  # func1 = timer(func1)  inner
 def func1():
     print('func1')
+```
 
 6. 多个装饰器装饰同一个函数
 ```
@@ -136,8 +137,22 @@ def func1():
 print(func1())  # 6
 ```
 
-
-
+### URL的命名和反向解析
+**普通URL**
+1. 命名
+```
+url(r'^publisher_list/',views.publisher_list,name='publisher'),
+```
+2. 使用  
+视图中使用:
+```
+from django.urls import reverse
+reverse('publisher') ---> '/app01/publisher_list/'
+```
+模板中使用:
+```
+{% url'publisher' %} ---> '/app01/publisher/'
+```
 
 
 
