@@ -229,6 +229,9 @@ ret = models.Person.objects.filter(id__in=[1, 3]
 ret = models.Person.objects.filter(name__contains='alex')  # 包含alex
 ret = models.Person.objects.filter(name__icontains='alex')  # 包含alex
 
+ret = models.Person.objects.filter(name__startswith='a')  # 以a开头
+ret = models.Person.objects.filter(name__istartswith='a')  # 以a开头忽略大小写
+
 
 
 
