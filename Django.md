@@ -227,10 +227,13 @@ ret = models.Person.objects.filter(id__range=[1, 3])  # 范围  左右都包含
 ret = models.Person.objects.filter(id__in=[1, 3]
 
 ret = models.Person.objects.filter(name__contains='alex')  # 包含alex
-ret = models.Person.objects.filter(name__icontains='alex')  # 包含alex
+ret = models.Person.objects.filter(name__icontains='alex')  # 包含alex 忽略大小写
 
 ret = models.Person.objects.filter(name__startswith='a')  # 以a开头
-ret = models.Person.objects.filter(name__istartswith='a')  # 以a开头忽略大小写
+ret = models.Person.objects.filter(name__istartswith='a')  # 以a开头 忽略大小写
+
+ret = models.Person.objects.filter(name__endswith='x')  # 以x结尾
+ret = models.Person.objects.filter(name__iendswith='X')  # 以x结尾 忽略大小写
 
 
 
