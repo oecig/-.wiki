@@ -154,5 +154,24 @@ reverse('publisher') ---> '/app01/publisher_list/'
 {% url'publisher' %} ---> '/app01/publisher/'
 ```
 
+### 字段和字段的参数
+AutoField  
+自增的整形字段，必填参数primary_key=True，成为数据库的主键，一个model不能有两个AutoField字段
 
+IntegerField  
+一个整数类型，数值的范围是 -2147483648 ~ 2147483647
 
+BooleanField  
+布尔值类型
+
+CharField  
+字符类型，必须提供max_length参数
+
+TextField  
+文本类型
+
+DateTimeField  
+日期时间字段，格式为YYYY-MM-DD HH:MM
+
+DecimalField  
+十进制小数，参数：max_digits(小数总长度)，decimal_places(小数位长度)
