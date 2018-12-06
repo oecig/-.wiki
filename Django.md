@@ -204,9 +204,16 @@ ret = models.Person.objects.all().order_by('age','id').reverse()
 ret = models.Person.objects.all().reverse()
 ```
 
+distinct() 去重
 
+count() 计数
+`ret = models.Person.objects.all().count()`
 
+first() 取第一个  last() 取最后一个  
+`ret = models.Person.objects.filter(id=100).first()`
 
+exists() 判断数据是否存在
+`ret = models.Person.objects.filter(id=1).exists()`
 
 
 
