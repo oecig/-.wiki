@@ -216,5 +216,21 @@ exists() 判断数据是否存在
 `ret = models.Person.objects.filter(id=1).exists()`
 
 
+### 单表的双下划线
+```
+ret = models.Person.objects.filter(id__gt=1)  # greater than    id大于1
+ret = models.Person.objects.filter(id__gte=1)  # greater than equal    id大于等于1
+ret = models.Person.objects.filter(id__lt=3)  # less than      id小于3
+ret = models.Person.objects.filter(id__lte=3)  # less than equal       id小于等于3
+ret = models.Person.objects.filter(id__gt=1, id__lt=3)      
+ret = models.Person.objects.filter(id__range=[1, 3])  # 范围  左右都包含
+ret = models.Person.objects.filter(id__in=[1, 3]
+
+ret = models.Person.objects.filter(name__contains='alex')  # 包含alex
+ret = models.Person.objects.filter(name__icontains='alex')  # 包含alex
+
+
+
+
 
 
