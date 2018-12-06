@@ -175,3 +175,34 @@ DateTimeField
 
 DecimalField  
 十进制小数，参数：max_digits(小数总长度)，decimal_places(小数位长度)
+
+### 查询的命令
+all() 获取所有的数据  
+`ret = models.Person.objects.all()`
+
+filter() 获取所有满足条件的所有对象  
+`ret = models.Person.objects.filter(id=1)`
+
+get() 获取一个对象，没有或者是多个的时候报错  
+`ret = models.Person.objects.get(id=1)`
+
+exclude() 获取不满足条件的所有对象  
+`ret = models.Person.objects.exclude(id=1)`
+
+values 获取对象的字段名和值（不指定字段名，则获取所有字段的名和值，指定字段名，获取按指定字段的名和值)  
+`ret = models.Person.objects.all().values('name','id')`
+
+values_list 获取对象的值（不指定字段名，则获取所有字段的值，指定字段名，则获取指定字段的值）  
+`ret = models.Person.objects.all().values_list('id','name')`
+
+
+
+
+
+
+
+
+
+
+
+
