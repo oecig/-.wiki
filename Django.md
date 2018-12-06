@@ -195,9 +195,14 @@ values 获取对象的字段名和值（不指定字段名，则获取所有字�
 values_list 获取对象的值（不指定字段名，则获取所有字段的值，指定字段名，则获取指定字段的值）  
 `ret = models.Person.objects.all().values_list('id','name')`
 
+order_by 排序，默认升序  
+`ret = models.Person.objects.all().order_by('age','id')`
 
-
-
+reverse() 给已经排好序的结果倒叙排序  
+```
+ret = models.Person.objects.all().order_by('age','id').reverse()
+ret = models.Person.objects.all().reverse()
+```
 
 
 
