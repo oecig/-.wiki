@@ -40,6 +40,12 @@ $(function(){
 
 
 ## jQuery的Ajax
+### 参数
+url:要求为string类型的参数,发送请求的地址  
+type:要求为string类型的参数,请求方式默认为GET  
+data:要求为string或者object类型的参数,发送到服务器的参数,如果已经不是字符串,将自动转换为字符串格式  
+success:要求为function类型的参数,请求成功后调用的回调参数,有两个参数  
+error:要求为function类型的参数,请求失败是被调用的函数，该函数有3个参数，分别是XMLHttpRequest对象,错误信息,捕获的错误对象(可选)
 
 ```
 <script>
