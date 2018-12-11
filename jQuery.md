@@ -39,4 +39,24 @@ $(function(){
 `$("div").css("background","red")`
 
 
+## jQuery的Ajax
+
+```
+<script>
+    $("#b1").on("click",function () {
+        $.ajax({
+            url:"/ajax_add/",
+            type:"GET",
+            data:{"i1":$("#i1").val(),"i2":("#i2").val()},
+            success:function(data){
+                $("#i3").val(data);
+            }
+        })
+    })
+</script>
+```
+
+
+
+
 
