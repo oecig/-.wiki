@@ -271,7 +271,20 @@ return render(request,'reg.html',{'form_obj':form_obj})
 {{ form_obj.user.errors.0 }}  该字段的第一个错误信息
 ```
 
+**字段和参数**
+1. 常用的字段
+CharField - input
+ChoiceFirld  - select框
+MultipleChoiceField  - 多选框
 
+2. 字段的参数
+required=True,  # 是否允许为空  
+widget=None,     #HTML插件  
+label=None,   #用于生成label标签或显示内容  
+initial=None,  #初始值  
+error_messages=None,    #错误信息  
+validators=[],  # 自定义验证规则  
+disabled=False,  # 是否可以编辑
 
 
 
