@@ -319,9 +319,6 @@ def clean_user(self):
     return value
 ```
 
-**全局钩子**
-```
-
 
 
 
