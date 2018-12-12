@@ -307,6 +307,20 @@ from django.core.validators import RegexValidator
 validators=[RegexValidator(r'^1[3-9]\d{9}$', '格式不正确')]
 ```
 
+**局部钩子**
+```
+定义一个方法clean_字段名(self,)的方法,如果没通过校验，则抛出异常ValidationError,若果通过校验的值
+
+def clean_user(self):
+    value = self.cleaned_data.get('user')
+    if 'alex' in value:
+        raise ValidationError('敏感词汇')
+
+    return value
+```
+
+**全局钩子**
+```
 
 
 
