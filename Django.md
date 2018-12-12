@@ -286,6 +286,26 @@ error_messages=None,    #错误信息
 validators=[],  # 自定义验证规则  
 disabled=False,  # 是否可以编辑
 
+3. 校验
+* 内置校验
+```
+required=True
+min_length=8
+max_length=12
+```
+
+* 自定义校验
+```
+from django.core.exceptions import ValidationError
+def check(value):
+    if 'alex' in value:
+        raise ValidationError('敏感词汇')
+validators=[check]
+```
+```
+from django.core.validators import RegexValidator
+validators=[RegexValidator(r'^1[3-9]\d{9}$', '格式不正确')]
+```
 
 
 
