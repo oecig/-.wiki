@@ -234,6 +234,44 @@ ret = models.Person.objects.filter(name__istartswith='a')  # 以a开头 忽略�
 
 ret = models.Person.objects.filter(name__endswith='x')  # 以x结尾
 ret = models.Person.objects.filter(name__iendswith='X')  # 以x结尾 忽略大小写
+```
+
+### form组件
+
+form表单可以完成的事：
+1. 提供input可以提交数据
+2. 对提交的数据进行校验
+3. 提供错误提示
+
+**定义form组件**
+```
+from django import forms
+
+class RegForm(forms.Form):
+    user = forms.CharField(label='用户名')
+    pwd = forms.CharField(label='密码')
+```
+
+**使用**
+
+* 视图中
+```
+form_boj = RegForm()
+return render(request,'reg.html',{'form_obj':form_obj})
+```
+
+* 模板中
+```
+{{ form_obj.as_p }}  生成所有的p标签  
+{{ form_obj.errors }}  所有字段的错误  
+{{ form_obj.user }}  该字段的input框  
+{{ form_obj.user.label}}  该字段的label(中文提示)  
+{{ form_obj.user.id_for_label }}  该字段的id  
+{{ form_obj.user.errors }}  该字段的所有错误信息  
+{{ form_obj.user.errors.0 }}  该字段的第一个错误信息
+```
+
+
 
 
 
