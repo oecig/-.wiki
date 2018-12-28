@@ -27,3 +27,23 @@ models.Book.objects.create(title='xxx',publisher_id=pub_obj.id)
 2. author_obj.books.set([多个要关联对象的id，])
 3. author_obj.books.set([多个要关联对象，])
 ```
+
+### 删除
+```
+models.Author.objects.get(id=1).delete()
+models.Author.objects.filter(id=1).delete()
+```
+
+### 修改
+```
+pub_obj.name = 'new_xxx'
+pub_obj.save()
+**外键**
+book_obj.title = 'xxx'
+book_obj.publisher = pub_obj 或者 book_obj.publisher_id = pub_obj.id
+book_obj.save()
+**多对多**
+1. author_obj.name = 'new_name'   
+2. author_obj.save()
+3. author_obj.books.set([多个要关联对象，])   author_obj.books.set([多个要关联对象的id，])
+
