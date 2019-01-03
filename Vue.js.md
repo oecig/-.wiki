@@ -22,3 +22,21 @@ v-on:click="myClick"
 ```
 
 
+**v-for**
+```
+<div v-for="item in items">
+    {{ item.text }}
+</div>
+
+为数组索引指定别名
+<div v-for="(item,index) in items"></div>
+```
+
+### v-on
+缩写:@
+用法:绑定事件监听器
+```
+<button v-on:click="add(index)">press</button>
+```
+
+
