@@ -18,9 +18,10 @@ many=True
 正向序列化用read_only=True，反向序列化用write_only=True
 ```
 
-### 校验
+
+
 ```
-require=False
+serializer.ModelSerializer  序列化  
+视图： GenericViewSet   views.AuthorViewSet.as_view({'get':'list'})  
 
-
-
+```
