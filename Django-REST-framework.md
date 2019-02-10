@@ -19,8 +19,11 @@ many=True
 ```
 
 ```
-serializer.ModelSerializer  序列化  
-视图： GenericViewSet   views.AuthorViewSet.as_view({'get':'list'})  
+class BookModelSerializer(serializers.ModelSerializer):
+
+    class Meta:
+        model = models.Book
+        fields = "__all__" 
 ```
 
 ```
