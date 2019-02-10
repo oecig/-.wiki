@@ -18,10 +18,17 @@ many=True
 正向序列化用read_only=True，反向序列化用write_only=True
 ```
 
-
-
 ```
 serializer.ModelSerializer  序列化  
 视图： GenericViewSet   views.AuthorViewSet.as_view({'get':'list'})  
+```
 
+```
+from rest_framework.viewsets import ModelViewSet
+
+class AuthorViewSet(ModelViewSet):
+    queryset = models.Author.objects.all()
+    serializer_class = AuthorModelSerializer
+
+url(r'authors/$',views.AuthorViewSet.as_view(actions={'get':'list','post':'create'}))
 ```
