@@ -35,3 +35,8 @@ class AuthorViewSet(ModelViewSet):
 
 url(r'authors/$',views.AuthorViewSet.as_view(actions={'get':'list','post':'create'}))
 ```
+
+增:效验请求数据>执行反序列化过程>保存数据库>将保存的对象序列化并返回
+删:判断要删除的数据是否存在.>执行数据库删除
+改:判断要修改的数据是否存在>效验请求的参数>执行反序列化过程>保存数据库>将保存的对象序列化并返回
+查:查询数据库>将数据序列化并返回
