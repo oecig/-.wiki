@@ -1,3 +1,6 @@
+### 安装
+`pip3 install django==1.11.16`
+
 ### 过滤器
 `语法:{{value|filter_name:参数}}  # 参数最多有一个`
 
