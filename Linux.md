@@ -6,4 +6,6 @@ ps -ef | grep nginx
 iptables -F
 systemctl stop firewalld
 systemctl disable firewalld
+
+netstate -tunlp 查看进程端口号
 ```
