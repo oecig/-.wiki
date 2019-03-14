@@ -6,10 +6,12 @@
 从内部传入一个字符串参数，然后发送给浏览器
 
 2. render
-render方法可接受三个参数，
+render方法可接受三个参数，第一个是request参数，二是带渲染的html模板文件，三是保存数据的字典参数
 
-3. redirect   
+3. redirect
+接受一个url参数，表示让浏览器跳转取指定的URL
 ```
+
 ## ORM 
 ```
 ​单独的文件加载Django环境
@@ -22,9 +24,9 @@ render方法可接受三个参数，
 ```
 
 ## ​模板语法
-
-​### 路由
-### 视图:FBV   CBV  **重要**     ---> 面向对象 类的继承和多继承
+```
+路由
+视图:FBV   CBV  **重要**     ---> 面向对象 类的继承和多继承
 
 ## Cookie和Session
 
@@ -41,7 +43,7 @@ render方法可接受三个参数，
 ​	process_tempalte_response
 
 ​	process_response
-
+```
 ## AJAX
 
 ​	Django中配置ajax请求的CSRFtoken
