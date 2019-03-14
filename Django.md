@@ -1,8 +1,15 @@
 ### 安装
 `pip3 install django==1.11.16`
 
-HttpResponse redirect render  
+```
+1. HttpResponse
+从内部传入一个字符串参数，然后发送给浏览器
 
+2. render
+render方法可接受三个参数，
+
+3. redirect   
+```
 ## ORM 
 ```
 ​单独的文件加载Django环境
