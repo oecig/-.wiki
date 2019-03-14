@@ -1,3 +1,38 @@
+```
+ret = models.Publisher.objects.all()   # all() 获取所有的数据，返回对象列表
+
+ret = models.Publisher.objects.filter(id=1)   # filter() 获取满足所有条件的所有对象，返回对象列表
+
+ret = models.Publisher.objects.get(id=1)   # get() 获取一个对象，没有或者是多个的时候报错
+
+ret = models.Publisher.objects.exclude(id=1)   # exclude()获取不满足条件的所有对象，返回对象列表
+
+# values() 获取对象的字段名和值，不指定字段名，获取所有字段的名和值，指定字段名，获取指定字段的名和值
+ret = models.Publisher.objects.all().values('name','id')
+
+# values_list() 获取对象的值，不指定字段名，获取所有字段的值，指定字段名，获取指定字段值
+ret = models.Publisher.objects.all().values_list('name','id')
+
+# order_by() 排序，默认为升序
+ret = models.Publisher.objects.all().order_by('age','id')
+
+# reverse() 给已经排好序的结果倒叙排序
+ret = models.Publisher.objects.all().order_by('age','id').reverse()
+ret = models.Publisher.objects.all().reverse()
+
+# distinct() 去重
+
+#count() 计数
+ret = models.Publisher.objects.all().count()
+
+# first() 取第一个 last() 取最后一个对象
+ret = models.Publisher.objects.filter(id=100).first()
+
+# exists() 判断数据是否存在，返回布尔值
+ret = models.Publisher.objects.filter(id=100).exists()
+```
+
+
 ### 查询
 ```
 models.Publisher.objects.all()   # 查询所有的数据 >> QuerySet对象列表
