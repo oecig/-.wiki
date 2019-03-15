@@ -1,6 +1,49 @@
 ### 安装
 `pip3 install django==1.11.16`
 
+httprequest/render/redirect
+
+​ORM(重点): 
+单独的文件加载Django环境
+必知必会13条
+常用字段和方法
+单表查询、跨表查询（外键、多对多（3种））
+分组和聚合
+事务操作、行级锁
+F和Q
+
+​模板语法
+
+​路由
+
+​视图:
+FBV
+CBV  **重要**     ---> 面向对象 类的继承和多继承
+
+Cookie和Session
+
+中间件(重点):
+三个要点：执行顺序和时间点、参数、返回值
+process_request
+process_view
+process_exception
+process_tempalte_response
+process_response
+
+AJAX:
+Django中配置ajax请求的CSRFtoken
+
+form组件、ModelForm、FormSet和ModelFormSet:
+Form  **重要**
+局部钩子和全局钩子  --> 看过Django的源码
+
+​ModelForm **重要** form 与Model 结合
+
+formset/ModelformSet
+{{ formsetobj.management_form }}  --> 告诉后端提交了多少条数据
+每一行加id
+
+
 ```
 1. HttpResponse
 从内部传入一个字符串参数，然后发送给浏览器
