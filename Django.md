@@ -30,20 +30,20 @@ render方法可接受三个参数，第一个是request参数，二是带渲染�
 
 ## **中间件** 
 中间件：中间件是一个用来处理Django的请求和响应的框架级别的钩子
-```
+
 ​三个要点：执行顺序和时间点、参数、返回值
 
-​**process_request**
+​process_request
 process_request的返回值可以是None或者是HttpResponse，返回值是None的话就按正常流程往下走，如果返回值是HttpResponse，Django将不执行视图函数，而将响应对象返回给浏览器
 
-​	process_view
+​**process_view**
 
-​	process_exception
+​**process_exception**
 
-​	process_tempalte_response
+​**process_tempalte_response**
 
-​	process_response
-```
+​**process_response**
+
 ## AJAX
 Django中配置ajax请求的CSRFtoken
 
