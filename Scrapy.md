@@ -1,0 +1,34 @@
+## CrawlSpider
+```
+创建Scrapy工程  
+scrapy startproject <工程名称>
+创建爬虫文件
+scrapy genspider -t crawl spider <爬虫名称> www.xxx.com
+```
+
+```
+class ChoutidemoSpider(CrawlSpider):
+    name = 'choutiDemo'
+    # allowed_domains = ['www.chouti.com']
+
+    # 起始url
+    start_urls = ['http://www.chouti.com/']
+
+    # 提取动作，可包含多个Rule
+    rules = (
+             # 链接提取器，提取response中符合规则的链接
+        Rule(LinkExtractor(allow=r'Items/'), callback='parse_item', follow=True),
+    )
+
+    def parse_item(self, response):
+        i = {}
+        #i['domain_id'] = response.xpath('//input[@id="sid"]/@value').extract()
+        #i['name'] = response.xpath('//div[@id="name"]').extract()
+        #i['description'] = response.xpath('//div[@id="description"]').extract()
+        return i
+```
+CrawlSpider整体爬取流程
+1. 爬虫文件首先根据起始url，获取该url的网页内容  
+2. 链接提取器会根据指定提取规则将步骤a中网页内容中的链接进行提取
+3. 规则解析器会根据指定解析规则将链接提取器中提取到的链接中的网页内容根据指定的规则进行解析
+4. 将解析数据封装到item中，然后提交给管道进行持久化存储
