@@ -1,8 +1,11 @@
 ## Spider
-**执行顺序**  
-spiders的yield将request发送给engine<br>
-engine不做任何处理发送给scheduler(url调度器)  
-scheduler生成request交给engine  
+### 执行顺序
+spiders的yield将request发送给engine
+
+engine不做任何处理发送给scheduler(url调度器)
+
+scheduler生成request交给engine
+
 engine拿到request，通过middleware进行过滤发送给donwnloader  
 downloader在网上获取到response数据后，经过middleware进行过滤发送给engine  
 engine获取到response数据后，返回给spiders,spiders的parse方法对获取到的response数据进行处理，解析出items或者requests  
