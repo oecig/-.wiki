@@ -1,5 +1,5 @@
 ## Spider
-**执行顺序**
+**执行顺序**  
 spiders的yield将request发送给engine  
 engine不做任何处理发送给scheduler(url调度器)  
 scheduler生成request交给engine  
