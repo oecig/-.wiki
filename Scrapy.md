@@ -1,3 +1,13 @@
+## Spider
+**执行顺序**
+spider的yield将request发送给engine
+engine不做任何处理发送给scheduler(url调度器)
+scheduler生成request交给engine
+engine拿到request，通过middleware进行过滤发送给donwnloader
+downloader在网上获取到response数据后，返回给spider
+
+
+
 ## CrawlSpider
 ```
 创建Scrapy工程  
