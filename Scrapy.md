@@ -25,6 +25,19 @@ extract转码并提取内容返回值为列表
 * 查重（并丢弃）
 * 将爬取结果保存到数据库中
 
+**核心方法**
+```
+open_spider(spider)
+
+close_spider(spider)
+
+from_crawler(cls,crawler)
+
+process_item(item,spider)
+```
+
+
+
 
 ## CrawlSpider
 ```
