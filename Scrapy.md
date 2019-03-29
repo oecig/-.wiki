@@ -18,8 +18,12 @@ engine获取到items或者requests，将items发送给item pipelines，将reques
 
 extract转码并提取内容返回值为列表
 
+### Item Pipeline
+作用
 
-
+* 清理HTML数据
+* 验证爬取的数据（检验item包含某些字段）
+* 查重（并丢弃）
 ## CrawlSpider
 ```
 创建Scrapy工程  
