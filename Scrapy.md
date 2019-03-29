@@ -6,11 +6,16 @@ engine不做任何处理发送给scheduler(url调度器)
 
 scheduler生成request交给engine
 
-engine拿到request，通过middleware进行过滤发送给donwnloader  
-downloader在网上获取到response数据后，经过middleware进行过滤发送给engine  
-engine获取到response数据后，返回给spiders,spiders的parse方法对获取到的response数据进行处理，解析出items或者requests  
-将解析出来的items或者requests发送给engine  
-engine获取到items或者requests，将items发送给item pipelines，将requests发送给scheduler  
+engine拿到request，通过middleware进行过滤发送给donwnloader
+
+downloader在网上获取到response数据后，经过middleware进行过滤发送给engine
+ 
+engine获取到response数据后，返回给spiders,spiders的parse方法对获取到的response数据进行处理，解析出items或者requests
+
+将解析出来的items或者requests发送给engine
+
+engine获取到items或者requests，将items发送给item pipelines，将requests发送给scheduler
+
 extract转码并提取内容返回值为列表
 
 
