@@ -37,7 +37,10 @@ render方法可接受三个参数，第一个是request参数，二是带渲染�
 process_request的返回值可以是None或者是HttpResponse，返回值是None的话就按正常流程往下走，如果返回值是HttpResponse，Django将不执行视图函数，而将响应对象返回给浏览器
 
 ### process_view
+process_view返回None或者一个HttpResponse对象，如果返回None，Django将继续处理这个请求，执行其他中间件的process_view方法，然后再执行相应的视图，如果它返回一个HttoResponse对象，Django不会调用适当的视图函数，它将执行中间件的process_response方法并将应用到该HttpResponse并返回结果
+
 ### process_exception
+这个方法只有在视图函数中出现异常才执行，返回值是None或者HttpResponse对象。如果是HttpResponse对象，Django将调用模板和中间件中的process_response方法，并返回给浏览器，否则将默认处理异常。如果返回一个None，则交给下一个中间件的process_exception方法来处理异常，它的执行顺序也是按照中间件注册顺序倒叙执行
 ### process_tempalte_response
 ### process_response
 
