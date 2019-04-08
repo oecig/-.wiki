@@ -1,4 +1,10 @@
 ## Spider
+### 创建工程
+```
+cd project_name（进入项目目录）
+
+scrapy genspider 应用名称 爬取网页的起始url （例如：scrapy genspider xxx www.xxx.com）
+```
 ### 执行顺序
 spiders的yield将request发送给engine
 
